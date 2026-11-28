@@ -10,6 +10,6 @@ Three guitar arpeggio etudes on *Minor Swing* (Reinhardt-Grapelli). Each one is 
 
 Every note was checked by script against the chord in its bar (approach notes against the note they lead to), and against the `guitar-etude` fingering rule: while a chord lasts, consecutive notes are at most 3 frets apart on the same or an adjacent string; at a chord change the move is at most 6 frets (these etudes use 3 at most); each bar fits a four-fret window. The tabs sit in frets 0-10. They have not been played on an instrument.
 
-Run the check yourself: `python3 .agents/skills/guitar-etude/scripts/check_etude.py "ETUDES/Minor Swing/etude-1-rising-tide.md"`.
+Run the check yourself: `python3 .claude/skills/guitar-etude/scripts/check_etude.py "ETUDES/Minor Swing/etude-1-rising-tide.md"`.
 
-Chart source: `SONGS/minor-swing.md`. Arpeggio and scale definitions: `.agents/skills/music-theory-arpeggios` and `.agents/skills/music-theory-scales`.
+Chart source: `SONGS/minor-swing.md`. Arpeggio and scale definitions: `.claude/skills/music-theory-arpeggios` and `.claude/skills/music-theory-scales`.

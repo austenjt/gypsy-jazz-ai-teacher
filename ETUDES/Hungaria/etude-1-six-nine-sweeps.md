@@ -93,4 +93,4 @@ E|------------------------|------------------------|------------------------|---
 - At bars 13-14-15 the bass walks B, Bb, A. Play the three bars slowly and find the nearest chord tone at each change.
 - In bar 32, play the enclosure (Ab, F#, G) as three even eighths with the weight on the G, then leave the rest empty.
 
-Every pitch in the tab was checked against the chord in its bar by script (`.agents/skills/guitar-etude/scripts/check_etude.py`), and so was the fingering rule: inside a chord the biggest jump between notes is 3 frets, at a chord change it is 3 frets, and no bar needs more than a four-fret window. The frets run from 0 to 7. The etude has not been played on an instrument; fingerings are one way to play it, not the only way.
+Every pitch in the tab was checked against the chord in its bar by script (`.claude/skills/guitar-etude/scripts/check_etude.py`), and so was the fingering rule: inside a chord the biggest jump between notes is 3 frets, at a chord change it is 3 frets, and no bar needs more than a four-fret window. The frets run from 0 to 7. The etude has not been played on an instrument; fingerings are one way to play it, not the only way.

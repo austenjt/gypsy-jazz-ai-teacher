@@ -25,9 +25,9 @@ The one idea that makes it work: **the plan is a hypothesis and the learner's fe
 | --- | --- |
 | `STUDENT/learner-profile.md` | Who the learner is, their goal, their level, their weak spots |
 | `STUDENT/practice-log.md` | What they did and how it went, session by session |
-| `.agents/skills/guitar-tablature` | How to write any exercise out as tab |
-| `.agents/skills/music-theory-scales`, `music-theory-arpeggios` | Scale and arpeggio definitions, movable patterns, how to label a line |
-| `.agents/skills/ireal-pro`, `SONGS/`, `IREAL/` | Songs and chord charts to practise on |
+| `.claude/skills/guitar-tablature` | How to write any exercise out as tab |
+| `.claude/skills/music-theory-scales`, `music-theory-arpeggios` | Scale and arpeggio definitions, movable patterns, how to label a line |
+| `.claude/skills/ireal-pro`, `SONGS/`, `IREAL/` | Songs and chord charts to practise on |
 | `GENERATED/` | Ready-made arpeggio positions by key and chord (for example A and G minor 6th) |
 | `ETUDES/` | Worked exercises on a real tune (Minor Swing) |
 

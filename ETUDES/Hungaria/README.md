@@ -10,4 +10,4 @@ Three guitar etudes on *Hungaria* (Django Reinhardt), key of G. Each one is a fu
 
 Every note was checked by script against the chord in its bar (approach notes and enclosures against the note they lead to), and against the `guitar-etude` fingering rule: while a chord lasts, consecutive notes are at most 3 frets apart on the same or an adjacent string; at a chord change the move is at most 6 frets (these etudes use 5 at most); each bar fits a four-fret window. The tabs sit in frets 0-10. They have not been played on an instrument.
 
-Run the check yourself: `python3 .agents/skills/guitar-etude/scripts/check_etude.py "ETUDES/Hungaria/etude-1-six-nine-sweeps.md"`.
+Run the check yourself: `python3 .claude/skills/guitar-etude/scripts/check_etude.py "ETUDES/Hungaria/etude-1-six-nine-sweeps.md"`.

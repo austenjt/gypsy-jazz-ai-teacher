@@ -1,6 +1,6 @@
 # Gypsy Jazz
 
-313 songs decoded from the `irealb://` playlist stored in the ireal-pro skill (`.agents/skills/ireal-pro/references/gypsy-jazz-313.irealb.txt`). For personal study.
+313 songs decoded from the `irealb://` playlist stored in the ireal-pro skill (`.claude/skills/ireal-pro/references/gypsy-jazz-313.irealb.txt`). For personal study.
 
 | Song | Composer | Style | Key |
 | --- | --- | --- | --- |

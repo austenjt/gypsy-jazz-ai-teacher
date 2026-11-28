@@ -57,4 +57,4 @@ E|------------------------|------------------------|------------------------|---
 - In bar 16, play the enclosure (A, G, G#) as three even eighths with the weight on the G#, then leave the rest empty before looping to bar 1.
 - Play the repeated top note in bars 5 and 13 with a slightly harder second pick.
 
-Every pitch in the tab was checked against the chord in its bar by script (`.agents/skills/guitar-etude/scripts/check_etude.py`), and so was the fingering rule: inside a chord the biggest jump between notes is 3 frets, at a chord change it is 3 frets, and no bar needs more than a four-fret window. The etude has not been played on an instrument; fingerings are one way to play it, not the only way. The frets run from 0 to 10.
+Every pitch in the tab was checked against the chord in its bar by script (`.claude/skills/guitar-etude/scripts/check_etude.py`), and so was the fingering rule: inside a chord the biggest jump between notes is 3 frets, at a chord change it is 3 frets, and no bar needs more than a four-fret window. The etude has not been played on an instrument; fingerings are one way to play it, not the only way. The frets run from 0 to 10.

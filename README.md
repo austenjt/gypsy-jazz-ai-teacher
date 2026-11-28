@@ -51,7 +51,7 @@ The skills work together. For example: a lesson plan picks a tune from `SONGS/`,
 
 | Folder | Contents |
 | --- | --- |
-| `.agents/skills/` | The skills themselves (see above) |
+| `.claude/skills/` | The skills themselves (see above) |
 | `SONGS/` | Hand-checked chord charts. Currently `minor-swing.md` |
 | `IREAL/` | 376 decoded gypsy jazz charts from two iReal Pro playlists, one file per song: `rn-style-gj-charts/` (63) and `gypsy-jazz/` (313). The bar view in each file is a mechanical split, not hand-checked; the raw decoded chart is in every file |
 | `GENERATED/` | Generated arpeggio tab by quality and root. `minor/A` (A minor 6th) and `minor/G` (G minor 6th): one-note-per-string positions and two-notes-per-string shapes, all up to fret 16 |
@@ -71,14 +71,14 @@ Open the folder as a project in Bionic (see below), then try a prompt:
 
 ## Using it in Bionic
 
-**As a project.** Open this folder as a project in Bionic. Project skills live in `.agents/skills/`, so they load automatically for every session in that project. Type `@lesson-planning`, `@guitar-tablature`, `@music-theory-scales`, `@music-theory-arpeggios`, `@guitar-etude` or `@ireal-pro` to trigger a skill explicitly, or just ask and let the model pick it.
+**As a project.** Open this folder as a project in Bionic. Project skills live in `.claude/skills/`, so they load automatically for every session in that project. Type `@lesson-planning`, `@guitar-tablature`, `@music-theory-scales`, `@music-theory-arpeggios`, `@guitar-etude` or `@ireal-pro` to trigger a skill explicitly, or just ask and let the model pick it.
 
-**Anywhere else.** Copy the skill folders you want from `.agents/skills/` into another project's `.agents/skills/` folder, or install them globally from Bionic's Settings → Skills. The skills refer to each other and to the content folders, so copy `lesson-planning` together with the folders it points at if you want the full set.
+**Anywhere else.** Copy the skill folders you want from `.claude/skills/` into another project's `.claude/skills/` folder, or install them globally from Bionic's Settings → Skills. The skills refer to each other and to the content folders, so copy `lesson-planning` together with the folders it points at if you want the full set.
 
 ## Repo layout
 
 ```
-.agents/skills/
+.claude/skills/
   lesson-planning/
     SKILL.md          # intake, plans, feedback, adapting to weak spots
     templates/        # learner-profile.md, practice-log.md
@@ -137,5 +137,5 @@ Patterns are labelled with a name line above the tab and a degree line below (`R
 
 - **A new key or chord quality:** generate arpeggio tab the same way as `GENERATED/minor/A`, using the formulas in `music-theory-arpeggios`.
 - **A new tune:** use `ireal-pro` to find and decode it, then save a chart in `SONGS/`.
-- **A new skill:** add a folder under `.agents/skills/` with a `SKILL.md` that has front matter (`name`, `display-name`, `description`), then list it here.
+- **A new skill:** add a folder under `.claude/skills/` with a `SKILL.md` that has front matter (`name`, `display-name`, `description`), then list it here.
 - **Improving lesson-planning:** the skill reviews the practice log every five sessions and proposes changes to itself. It never edits itself without your agreement.

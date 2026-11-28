@@ -1,6 +1,6 @@
 # RN style GJ charts
 
-63 songs decoded from the `irealb://` playlist stored in the ireal-pro skill (`.agents/skills/ireal-pro/references/rn-style-gj-charts-63.irealb.txt`). For personal study.
+63 songs decoded from the `irealb://` playlist stored in the ireal-pro skill (`.claude/skills/ireal-pro/references/rn-style-gj-charts-63.irealb.txt`). For personal study.
 
 | Song | Composer | Style | Key |
 | --- | --- | --- | --- |

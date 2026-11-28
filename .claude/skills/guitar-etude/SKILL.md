@@ -92,7 +92,7 @@ Before handing an etude to anyone:
 - **Window check.** No bar needs more than a four-fret window.
 - **Voice-leading.** The last note of one chord and the first note of the next are close, ideally a step or a half step.
 - **Range and tuning.** Frets 0-24, standard tuning unless stated.
-- **Run the script.** `python3 .agents/skills/guitar-etude/scripts/check_etude.py ETUDE.md` checks chord tones, the distance rule, chord-change moves and the bar window against a finished tab in the `ETUDES/` format (six lines, eight three-column slots per bar, chord label and bar number above each bar).
+- **Run the script.** `python3 .claude/skills/guitar-etude/scripts/check_etude.py ETUDE.md` checks chord tones, the distance rule, chord-change moves and the bar window against a finished tab in the `ETUDES/` format (six lines, eight three-column slots per bar, chord label and bar number above each bar).
 - **Say what was not tested.** Scripts check notes against chords; they do not play the guitar. State that the etude has not been played unless it has.
 
 ## Good habits
