@@ -143,3 +143,7 @@ When tab arrives as input:
 - If tuning, capo, or key is unknown and it matters, ask before writing the block.
 - Keep to six strings and 24 frets. If a requested note is outside the instrument, say so and offer the nearest playable option.
 - When the reader asks for a different layout, adapt. Defaults here are defaults, not rules.
+
+## Rules saved by Reflect
+
+- When generating tablature, don't display picking marks, in number 19 unless the user asks you to generate them (saved Nov 28, 2026)
